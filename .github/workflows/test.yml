@@ -6,4 +6,4 @@ jobs:
     runs-on: ubuntu-latest
     environment: test
     steps:
-      - run: echo "call!"
+      - run: echo "call! v2"
