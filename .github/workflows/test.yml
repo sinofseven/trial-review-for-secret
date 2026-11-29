@@ -1,0 +1,9 @@
+on:
+  push:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    environment: test
+    steps:
+      - run: echo "call!"
